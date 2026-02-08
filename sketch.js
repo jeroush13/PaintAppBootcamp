@@ -5,7 +5,7 @@ function isPaintAllowed(mouseY, baseH, brushSize) {
 }
 
 // Helper to toggle Test Mode [cite: 137-144, 778-782]
-const TEST_MODE = true; 
+const TEST_MODE = false; 
 
 // 1. CONFIGURATION
 const CONFIG = {
